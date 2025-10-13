@@ -4,7 +4,9 @@ Metadata for custom enemies are structured like this:
 
 ```ini
 [enemy]
-sprite=epic         // The name of the sprite that the enemy will use. This sprite is required in order for custom enemies to be loaded.
-frame=1             // The frame number for the sprite. For intended behavior, ensure that the speed of your sprite is 0.
+sprite=epic         // The name of the sprite that the enemy will use.
+frame=1             // The frame number for the sprite.
 player_check=0      // Whether the game will prevent the enemy from spawning if you are playing as it.
 ```
+
+If the enemy sprite doesn't exist, the enemy will not be loaded. If you have the frame for the enemy set to a number that isn't 1, I'd suggest making sure that the sprite used has a speed of 0, or else you will get behavior that likely isn't intended.
