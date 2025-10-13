@@ -1,1 +1,0 @@
-This is a sidebar containing guides for the actual modding process.
