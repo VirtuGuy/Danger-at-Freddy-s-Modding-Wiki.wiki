@@ -1,0 +1,1 @@
+Welcome to the Danger at Freddy's Modding Wiki. Here you can find official documentation for modifying Danger at Freddy's. Whether it's making a mod, replacing textures, or even making your own custom content.
